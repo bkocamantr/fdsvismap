@@ -122,10 +122,9 @@ class TestVisibilityCalculations:
         time = 500
         x, y = 2, 4
         waypoint_id = 2
-        # TODO: Change this function later to return bool
         result = vis_map.wp_is_visible(time, x, y, waypoint_id)
         # Based on the example output, waypoint 2 is NOT visible at these coordinates
-        assert isinstance(result, (bool, np.bool_))
+        assert isinstance(result, bool)
 
     @pytest.mark.parametrize(
         "time,x,y,waypoint_id,expected",
